@@ -36,6 +36,10 @@ Then, just when I thought I was finished by pressing DRC, I got like 38 errors, 
 
 These errors were relatively easy to fix, all I had to do was make the thermal relief spokes 1 instead of 2 and it solved all my problems!
 
+## UPDATE
+
+It turns out the fash memory chip became obsolete, so all the inventory ran out. So I had to redesign my whole board to use the new W25Q16RVCPJQ TR flash memoru chip instead.
+
 # Assembly and Conclusion
 
 Since I was a beginner, this project was mainly learning and troubleshooting, and I think the troubleshooting part is really important to project in general as I was actually learning on how to solve problems. NOW, I need to assemble this thing by soldering and it ain't gonna be easy. The board is SMALL, like the size of my palm, so that's gonna be fun.

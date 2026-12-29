@@ -44,3 +44,7 @@ It turns out the fash memory chip became obsolete, so all the inventory ran out.
 
 Since I was a beginner, this project was mainly learning and troubleshooting, and I think the troubleshooting part is really important to project in general as I was actually learning on how to solve problems. NOW, I need to assemble this thing by soldering and it ain't gonna be easy. The board is SMALL, like the size of my palm, so that's gonna be fun.
 
+# Firmware use instructions
+
+After you connect my board to ardunio, you can paste my firmware code directly and upload it! How it works is pretty simple, it adds lots of features that you can access in the serial monitor in the Ardunio IDE. The app I created will tell you what the controls are. 
+
